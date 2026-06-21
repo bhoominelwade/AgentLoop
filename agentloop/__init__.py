@@ -18,6 +18,7 @@ from agentloop.protocol import (
     ProtocolError,
     parse,
 )
+from agentloop.guard import StepGuard, StopReason
 
 __all__: list[str] = [
     "Registry",
@@ -28,4 +29,6 @@ __all__: list[str] = [
     "FinalAnswer",
     "ProtocolError",
     "parse",
+    "StepGuard",
+    "StopReason",
 ]
