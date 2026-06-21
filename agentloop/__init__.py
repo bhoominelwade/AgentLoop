@@ -11,9 +11,21 @@ Public exports grow slice by slice as the runtime is built.
 __version__ = "0.1.0"
 
 from agentloop.registry import Registry, Tool, registry
+from agentloop.protocol import (
+    Action,
+    ToolCall,
+    FinalAnswer,
+    ProtocolError,
+    parse,
+)
 
 __all__: list[str] = [
     "Registry",
     "Tool",
     "registry",
+    "Action",
+    "ToolCall",
+    "FinalAnswer",
+    "ProtocolError",
+    "parse",
 ]
