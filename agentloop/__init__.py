@@ -19,6 +19,8 @@ from agentloop.protocol import (
     parse,
 )
 from agentloop.guard import StepGuard, StopReason
+from agentloop.llm import LLMClient, FakeClient, AnthropicClient
+from agentloop.prompt import build_system_prompt, render_scratchpad
 
 __all__: list[str] = [
     "Registry",
@@ -31,4 +33,9 @@ __all__: list[str] = [
     "parse",
     "StepGuard",
     "StopReason",
+    "LLMClient",
+    "FakeClient",
+    "AnthropicClient",
+    "build_system_prompt",
+    "render_scratchpad",
 ]
